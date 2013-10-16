@@ -1,5 +1,3 @@
-#Reaction
-
 A reactive, responsive e-commerce platform that focuses on:
 
 * Non-monolithic service architecture
