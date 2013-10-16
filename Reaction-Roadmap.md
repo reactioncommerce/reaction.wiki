@@ -21,6 +21,13 @@ Simple add for connectors (these are packages as well)
 
 #Core planned features:
 ##Packages
+* reaction shop - reactive,realtime ecommerce
+* an email capture tool - regwall,on exit
+* communicate effectively - email send
+* trusted social referral tracking
+* stat collection - real data in real time
+
+
 ##Ecommerce
 * Dashboard - Order Management
 * Dashboard - Customer Management
